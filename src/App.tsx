@@ -5,26 +5,24 @@ import { NeuralCanvas } from './components/Background/NeuralCanvas';
 import { Hero } from './sections/Hero';
 import { About } from './sections/About';
 import { Skills } from './sections/Skills';
-import { Experience } from './sections/Experience';
+import { Education } from './sections/Education';
 import { Projects } from './sections/Projects';
-import { Analytics } from './sections/Analytics';
 import { Certifications } from './sections/Certifications';
-import { Blog } from './sections/Blog';
 import { Contact } from './sections/Contact';
 import { Footer } from './sections/Footer';
+
+const bootLogs = [
+  'Loading Giridharan K portfolio...',
+  'Preparing machine learning projects...',
+  'Loading skills and education...',
+  'Ready. Welcome!'
+];
 
 const App: React.FC = () => {
   const [isLightMode, setIsLightMode] = useState<boolean>(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [bootStep, setBootStep] = useState(0);
-
-  const bootLogs = [
-    'Initializing Sugandhar_AI Core Node...',
-    'Loading YOLOv8 & TensorRT Inference Engines...',
-    'Building vector indexing pipelines...',
-    'Handshake established. Welcoming recruiter...'
-  ];
 
   // Boot loader sequence
   useEffect(() => {
@@ -70,10 +68,9 @@ const App: React.FC = () => {
   const navItems = [
     { label: 'About', id: 'about' },
     { label: 'Skills', id: 'skills' },
-    { label: 'Experience', id: 'experience' },
+    { label: 'Education', id: 'education' },
     { label: 'Projects', id: 'projects' },
-    { label: 'Telemetry', id: 'analytics' },
-    { label: 'Publications', id: 'blog' },
+    { label: 'Certifications', id: 'certifications' },
     { label: 'Contact', id: 'contact' },
   ];
 
@@ -91,7 +88,7 @@ const App: React.FC = () => {
             <div className="w-full max-w-md border border-dark-border bg-dark-surface/65 p-6 rounded-2xl shadow-2xl backdrop-blur-md">
               <div className="flex items-center gap-2 mb-4 pb-2 border-b border-dark-border/40 text-slate-300">
                 <Terminal className="w-5 h-5 text-neon-cyan animate-pulse" />
-                <span className="font-semibold text-sm">SUGANDHAR_OS v2.4 BOOT</span>
+                <span className="font-semibold text-sm">GIRIDHARAN K | PORTFOLIO</span>
               </div>
               
               {/* Animated checklist console */}
@@ -145,7 +142,7 @@ const App: React.FC = () => {
                   className="font-display font-black text-white light-mode:text-slate-800 text-xl tracking-tight flex items-center gap-1.5"
                 >
                   <Cpu className="w-5 h-5 text-neon-cyan" />
-                  <span>Sugandhar<span className="text-neon-cyan">.ai</span></span>
+                  <span>Giridharan<span className="text-neon-cyan">.dev</span></span>
                 </button>
 
                 {/* Desktop links */}
@@ -225,19 +222,13 @@ const App: React.FC = () => {
                 <Skills />
                 
                 <hr className="border-dark-border/30" />
-                <Experience />
+                <Education />
                 
                 <hr className="border-dark-border/30" />
                 <Projects />
                 
                 <hr className="border-dark-border/30" />
-                <Analytics />
-                
-                <hr className="border-dark-border/30" />
                 <Certifications />
-                
-                <hr className="border-dark-border/30" />
-                <Blog />
                 
                 <hr className="border-dark-border/30" />
                 <Contact />

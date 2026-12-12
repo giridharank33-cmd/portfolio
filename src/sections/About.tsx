@@ -1,62 +1,51 @@
 import { SectionHeader } from '../components/UI/SectionHeader';
 import { GlassCard } from '../components/UI/GlassCard';
-import { Eye, Cpu, Network, Layers, Server, Terminal } from 'lucide-react';
+import { Brain, BarChart3, Code2, Sparkles, Terminal } from 'lucide-react';
 
 const pillars = [
   {
-    title: 'Computer Vision',
-    desc: 'Real-time object detection, object tracking, and video analytics using YOLOv5/v8 and OpenCV.',
-    icon: Eye,
+    title: 'Machine Learning',
+    desc: 'Supervised learning with regression, classification, decision trees, random forests, KNN, SVM, and Naive Bayes.',
+    icon: Brain,
     color: 'text-neon-cyan',
     bgColor: 'bg-neon-cyan/10'
   },
   {
-    title: 'Generative AI & LLMs',
-    desc: 'Developing context-aware RAG search, semantic search chatbots, and fine-tuning models like Llama 3 & Mistral.',
-    icon: Network,
+    title: 'Generative AI & RAG',
+    desc: 'Building a PDF question-answering application with LangChain, embeddings, ChromaDB, and Streamlit.',
+    icon: Sparkles,
     color: 'text-neon-indigo',
     bgColor: 'bg-neon-indigo/10'
   },
   {
-    title: 'Agentic AI Systems',
-    desc: 'Designing stateful multi-agent decision chains with LangChain and LangGraph for reasoning tasks.',
-    icon: Brain,
+    title: 'Data Analysis',
+    desc: 'Cleaning and exploring datasets with Pandas and NumPy, and visualizing findings with Matplotlib and Excel.',
+    icon: BarChart3,
     color: 'text-neon-violet',
     bgColor: 'bg-neon-violet/10'
   },
   {
-    title: 'MLOps & Deployment',
-    desc: 'Deploying high-concurrency systems using FastAPI, Docker, Kubernetes, AWS, and Triton Inference Server.',
-    icon: Server,
+    title: 'Programming',
+    desc: 'Using Python and SQL (PostgreSQL) to prepare data, explore problems, and build machine learning projects.',
+    icon: Code2,
     color: 'text-neon-pink',
     bgColor: 'bg-neon-pink/10'
   },
   {
-    title: 'Edge AI Optimization',
-    desc: 'Quantizing models, compiling to ONNX, and optimizing for real-time edge processing via TensorRT.',
-    icon: Cpu,
+    title: 'Deep Learning & Vision',
+    desc: 'Developing foundational knowledge of PyTorch and computer vision.',
+    icon: Brain,
     color: 'text-neon-blue',
     bgColor: 'bg-neon-blue/10'
   },
   {
-    title: 'Deep Learning Core',
-    desc: 'Applying core neural architectures (CNNs, Transformers, Sequence Models) using PyTorch and TensorFlow.',
-    icon: Layers,
+    title: 'Developer Tools',
+    desc: 'Working with Git and GitHub to manage and share project code.',
+    icon: Terminal,
     color: 'text-emerald-400',
     bgColor: 'bg-emerald-500/10'
   }
 ];
-
-// Helper Brain icon if not imported from lucide
-function Brain(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
-      <path d="M12 6a3.5 3.5 0 0 0-3.5 3.5c0 1 .5 1.5 1 2s1 .5 1 1v1.5" />
-      <path d="M12 17h.01" />
-    </svg>
-  );
-}
 
 export const About: React.FC = () => {
   return (
@@ -64,8 +53,8 @@ export const About: React.FC = () => {
       <div className="max-w-6xl mx-auto">
         <SectionHeader
           badge="About Me"
-          title="Translating Research into Production Systems"
-          subtitle="A summary of my engineering philosophy, background, and core focus areas."
+          title="Learning by Building"
+          subtitle="A BCA graduate focused on machine learning, data analysis, and generative AI."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -83,8 +72,8 @@ export const About: React.FC = () => {
                     {/* Inner bezel border */}
                     <div className="relative p-[2px] bg-dark-bg rounded-full">
                       <img 
-                        src="/sugandhar.jpg" 
-                        alt="Sugandhar K" 
+                        src="/image_giri.jpeg"
+                        alt="Giridharan K"
                         className="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover shadow-2xl transition-transform duration-500 group-hover:scale-105"
                       />
                     </div>
@@ -92,13 +81,13 @@ export const About: React.FC = () => {
                   
                   <div className="text-center sm:text-left flex flex-col gap-1.5">
                     <span className="text-[10px] font-mono tracking-widest text-slate-400 uppercase">
-                      Core Developer
+                      Aspiring Engineer
                     </span>
                     <h3 className="text-2xl font-display font-extrabold text-white tracking-tight leading-none">
-                      Sugandhar K
+                      Giridharan K
                     </h3>
                     <p className="text-xs font-mono text-neon-cyan">
-                      Applied Data Scientist
+                      Machine Learning Engineer (Fresher)
                     </p>
                     <div className="mt-1 flex items-center justify-center sm:justify-start gap-2">
                       <span className="relative flex h-2 w-2">
@@ -106,7 +95,7 @@ export const About: React.FC = () => {
                         <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
                       </span>
                       <span className="text-[11px] font-medium text-emerald-400/90 font-mono">
-                        Available for Projects
+                        Open to Entry-Level Roles
                       </span>
                     </div>
                   </div>
@@ -114,24 +103,24 @@ export const About: React.FC = () => {
 
                 <h4 className="text-lg font-display font-bold text-white mb-3 flex items-center gap-2">
                   <Terminal className="w-4 h-4 text-neon-cyan" />
-                  <span>Who is Sugandhar?</span>
+                  <span>About Giridharan</span>
                 </h4>
                 
                 <p className="text-slate-300 leading-relaxed font-light mb-4 text-sm">
-                  I am a passionate <strong className="text-white font-medium">Applied Data Scientist</strong> at <strong className="text-neon-cyan font-medium">SeeWise AI</strong>. My day-to-day involves building industrial-grade Computer Vision and Generative AI products.
+                  I am a <strong className="text-white font-medium">BCA graduate (2026)</strong> seeking an entry-level Machine Learning Engineer or AI Engineer role.
                 </p>
                 <p className="text-slate-300 leading-relaxed font-light mb-4 text-sm">
-                  I specialize in transforming complex artificial intelligence research papers and raw models into scalable, production-ready solutions that run on local edge servers or cloud infrastructure.
+                  My hands-on projects cover regression, classification, and a Retrieval-Augmented Generation (RAG) application. I enjoy turning data and machine learning concepts into useful, understandable tools.
                 </p>
                 <p className="text-slate-300 leading-relaxed font-light text-sm">
-                  With over 2 years of hands-on experience, I focus heavily on performance optimization—squeezing maximum frame rates from edge devices, ensuring sub-second response times for enterprise knowledge assistants, and maintaining clean codebases with standard MLOps practices.
+                  I work with Python, SQL, Pandas, NumPy, and scikit-learn, and I am currently building with LangChain while strengthening my PyTorch and computer vision fundamentals.
                 </p>
               </div>
 
               {/* Status footer inside card */}
               <div className="mt-8 pt-4 border-t border-dark-border/40 flex items-center justify-between text-xs font-mono text-slate-400">
-                <span>Location: Chennai, India</span>
-                <span className="text-neon-cyan">Active Developer</span>
+                <span>Location: Porur, Chennai</span>
+                <span className="text-neon-cyan">BCA | 2026</span>
               </div>
             </GlassCard>
           </div>

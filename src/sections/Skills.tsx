@@ -2,66 +2,43 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { SectionHeader } from '../components/UI/SectionHeader';
 import { GlassCard } from '../components/UI/GlassCard';
-import { Terminal, Eye, Brain, Database, Cpu, Cloud, Settings } from 'lucide-react';
+import { Terminal, Brain, Database, Cpu } from 'lucide-react';
 
 const skillCategories = [
   {
-    id: 'vision',
-    title: 'Computer Vision',
-    icon: Eye,
-    color: 'border-neon-cyan/30 hover:border-neon-cyan/60 text-neon-cyan',
-    skills: [
-      'YOLOv8', 'YOLOv5', 'OpenCV', 'DeepSORT', 'EasyOCR', 
-      'TensorRT', 'ONNX', 'RTSP Streaming', 'Video Analytics', 'Edge AI'
-    ]
-  },
-  {
-    id: 'genai',
-    title: 'Generative AI',
-    icon: Brain,
-    color: 'border-neon-indigo/30 hover:border-neon-indigo/60 text-neon-indigo',
-    skills: [
-      'Llama 3', 'Mistral', 'Qwen2-VL', 'LangChain', 'LangGraph', 
-      'RAG Systems', 'Prompt Engineering', 'Agentic AI', 'Vision Language Models'
-    ]
-  },
-  {
-    id: 'mlops',
-    title: 'MLOps & Cloud',
-    icon: Cloud,
-    color: 'border-neon-pink/30 hover:border-neon-pink/60 text-neon-pink',
-    skills: [
-      'FastAPI', 'Docker', 'Kubernetes', 'AWS EC2', 'AWS S3', 
-      'AWS ECR', 'MLflow', 'Weights & Biases', 'GitHub Actions', 'Triton Inference Server'
-    ]
-  },
-  {
     id: 'programming',
-    title: 'Programming Core',
+    title: 'Programming & Tools',
     icon: Terminal,
-    color: 'border-neon-blue/30 hover:border-neon-blue/60 text-neon-blue',
-    skills: ['Python', 'SQL', 'Bash', 'Git', 'Linux']
+    color: 'border-neon-cyan/30 hover:border-neon-cyan/60 text-neon-cyan',
+    skills: ['Python', 'SQL', 'PostgreSQL', 'pgAdmin', 'Git', 'GitHub']
   },
   {
     id: 'ml',
     title: 'Machine Learning',
+    icon: Brain,
+    color: 'border-neon-indigo/30 hover:border-neon-indigo/60 text-neon-indigo',
+    skills: ['Supervised Learning', 'Linear Regression', 'Logistic Regression', 'Decision Tree', 'Random Forest', 'KNN', 'SVM', 'Naive Bayes', 'Scikit-learn', 'Data Preprocessing', 'Model Evaluation']
+  },
+  {
+    id: 'genai',
+    title: 'Generative AI & RAG',
+    icon: Brain,
+    color: 'border-neon-violet/30 hover:border-neon-violet/60 text-neon-violet',
+    skills: ['LLMs', 'Retrieval-Augmented Generation', 'LangChain', 'ChromaDB', 'Vector Databases', 'Embeddings', 'Streamlit', 'PyPDF']
+  },
+  {
+    id: 'data',
+    title: 'Data Analysis',
+    icon: Database,
+    color: 'border-neon-pink/30 hover:border-neon-pink/60 text-neon-pink',
+    skills: ['Pandas', 'NumPy', 'Exploratory Data Analysis', 'Data Cleaning', 'Data Visualization', 'Matplotlib', 'Excel']
+  },
+  {
+    id: 'deep-learning',
+    title: 'Deep Learning & Vision',
     icon: Cpu,
     color: 'border-emerald-500/30 hover:border-emerald-500/60 text-emerald-400',
-    skills: ['PyTorch', 'TensorFlow', 'Scikit-Learn', 'Transfer Learning', 'Model Quantization']
-  },
-  {
-    id: 'finetuning',
-    title: 'Fine-Tuning',
-    icon: Settings,
-    color: 'border-neon-violet/30 hover:border-neon-violet/60 text-neon-violet',
-    skills: ['LoRA', 'QLoRA', 'PEFT', 'Hugging Face Transformers']
-  },
-  {
-    id: 'vectordb',
-    title: 'Vector Databases',
-    icon: Database,
-    color: 'border-amber-500/30 hover:border-amber-500/60 text-amber-400',
-    skills: ['FAISS', 'ChromaDB', 'Qdrant']
+    skills: ['PyTorch (basics)', 'Computer Vision (basics)']
   }
 ];
 
@@ -77,8 +54,8 @@ export const Skills: React.FC = () => {
       <div className="max-w-6xl mx-auto">
         <SectionHeader
           badge="Technical Skills"
-          title="Engineered to Run Fast and Scale"
-          subtitle="Explore the technologies and tools I use to design, optimize, and deploy industrial-strength AI."
+          title="Tools I Work With"
+          subtitle="Skills and technologies from my coursework and hands-on projects."
         />
 
         {/* Tab filters */}

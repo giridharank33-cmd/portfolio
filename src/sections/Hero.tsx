@@ -1,22 +1,18 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, Download, Mail, Terminal, Eye, Brain, Cpu, Database, Activity } from 'lucide-react';
+import { ArrowRight, Download, Mail, Terminal, GraduationCap, Code2, MapPin } from 'lucide-react';
 
 const roles = [
+  'Machine Learning Engineer',
   'AI Engineer',
-  'Computer Vision Engineer',
-  'Generative AI Engineer',
-  'LLM Engineer',
-  'MLOps Engineer'
+  'Python Developer'
 ];
 
 const stats = [
-  { label: 'Experience', value: '2+ Years', icon: Cpu, color: 'text-neon-cyan' },
-  { label: 'Production Systems', value: '4+', icon: Activity, color: 'text-neon-blue' },
-  { label: 'Model Accuracy', value: '90%+ mAP', icon: Eye, color: 'text-neon-indigo' },
-  { label: 'Inference Speed', value: '25+ FPS', icon: Terminal, color: 'text-neon-violet' },
-  { label: 'Docs Processed', value: '1000+', icon: Database, color: 'text-neon-pink' },
-  { label: 'Inference Optimization', value: '12×', icon: Brain, color: 'text-neon-cyan' },
+  { label: 'Degree', value: 'BCA', icon: GraduationCap, color: 'text-neon-cyan' },
+  { label: 'Graduation', value: '2026', icon: Code2, color: 'text-neon-blue' },
+  { label: 'Score', value: '74%', icon: Terminal, color: 'text-neon-indigo' },
+  { label: 'Based in', value: 'Chennai', icon: MapPin, color: 'text-neon-violet' },
 ];
 
 export const Hero: React.FC = () => {
@@ -53,7 +49,7 @@ export const Hero: React.FC = () => {
           className="flex items-center gap-2 px-4 py-1.5 rounded-full border border-dark-border bg-dark-surface/40 backdrop-blur-md mb-8 text-xs font-mono text-slate-300"
         >
           <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-          <span>system_status: online</span>
+          <span>open_to: entry-level roles</span>
           <span className="text-slate-500">|</span>
           <span className="text-neon-cyan">v2.4.0-prod</span>
         </motion.div>
@@ -65,7 +61,7 @@ export const Hero: React.FC = () => {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-5xl md:text-7xl font-display font-extrabold tracking-tight text-white mb-4"
         >
-          Sugandhar K
+          Giridharan K
         </motion.h1>
 
         {/* Rotating Role animation */}
@@ -91,7 +87,7 @@ export const Hero: React.FC = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-xl md:text-2xl font-sans font-medium text-slate-200 max-w-3xl leading-relaxed mb-6"
         >
-          Building Production-Ready AI Systems That Solve Real-World Problems
+          Machine Learning Engineer (Fresher) | Python | GenAI & RAG
         </motion.h2>
 
         {/* Description */}
@@ -101,7 +97,7 @@ export const Hero: React.FC = () => {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-slate-400 max-w-2xl text-base md:text-lg leading-relaxed mb-10 font-light"
         >
-          AI Engineer with 2+ years of experience developing Computer Vision, Large Language Model, and Generative AI solutions. Specialized in deploying scalable AI systems including YOLO-based safety monitoring, ANPR vehicle tracking, enterprise RAG assistants, and LLM fine-tuning pipelines.
+          BCA graduate building practical machine learning and generative AI projects. I work with Python, SQL, scikit-learn, and RAG tools, and I’m seeking an entry-level Machine Learning Engineer or AI Engineer role.
         </motion.p>
 
         {/* CTA Buttons */}
@@ -112,13 +108,12 @@ export const Hero: React.FC = () => {
           className="flex flex-col sm:flex-row gap-4 mb-16 z-20"
         >
           <a
-            href="/Sugandhar_AI_ML.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/Giridharan_K_Resume.docx"
+            download
             className="btn-primary"
           >
             <Download className="w-5 h-5" />
-            <span>View Resume / CV</span>
+            <span>Download Resume</span>
           </a>
           
           <button
@@ -143,7 +138,7 @@ export const Hero: React.FC = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 w-full"
+          className="grid grid-cols-2 md:grid-cols-4 gap-4 w-full"
         >
           {stats.map((stat, i) => {
             const Icon = stat.icon;
