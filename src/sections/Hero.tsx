@@ -108,7 +108,7 @@ export const Hero: React.FC = () => {
           className="flex flex-col sm:flex-row gap-4 mb-16 z-20"
         >
           <a
-            href="/Giridharan_K_Resume.docx"
+            href="/Giridharan_K_Resume.pdf"
             download
             className="btn-primary"
           >
